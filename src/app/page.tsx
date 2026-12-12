@@ -605,6 +605,38 @@ const DATA = {
       image: "/certifications/BNSP.jpg",
     },
     {
+      title: "Unleashing the Power of AI Agents",
+      issuer: "IBM SkillsBuild",
+      year: { EN: "09 Dec 2026", ID: "09 Desember 2026" },
+      badge: { EN: "AI Agents", ID: "AI & Agen AI" },
+      credentialId: "ALM-COURSE_3825456",
+      image: "/certifications/IBM_AI_Agents.png",
+    },
+    {
+      title: "Classifying Data Using IBM Granite",
+      issuer: "IBM SkillsBuild",
+      year: { EN: "08 Dec 2026", ID: "08 Desember 2026" },
+      badge: { EN: "Data Classification & AI", ID: "Klasifikasi Data & AI" },
+      credentialId: "ALM-COURSE_4058910",
+      image: "/certifications/IBM_Granite_Classify_Data.png",
+    },
+    {
+      title: "AI Literacy",
+      issuer: "IBM SkillsBuild",
+      year: { EN: "07 Dec 2026", ID: "07 Desember 2026" },
+      badge: { EN: "Artificial Intelligence", ID: "Literasi AI" },
+      credentialId: "PLAN-1C903152880C",
+      image: "/certifications/IBM_AI_Literacy.png",
+    },
+    {
+      title: "Getting Started with Data",
+      issuer: "IBM SkillsBuild",
+      year: { EN: "07 Dec 2026", ID: "07 Desember 2026" },
+      badge: { EN: "Data Fundamentals", ID: "Dasar Data" },
+      credentialId: "PLAN-14F2691E3A32",
+      image: "/certifications/IBM_Getting_Started_Data.png",
+    },
+    {
       title: "DSF 52.0 — Data Analyst & Business Intelligence",
       issuer: "Dibimbing.id",
       year: { EN: "17 – 19 Jun 2026", ID: "17 – 19 Juni 2026" },
@@ -1644,8 +1676,8 @@ export default function PortfolioPage() {
               <div className="mx-auto mt-2.5 h-1 w-14 rounded-full bg-amber-500" />
               <p className="mt-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
                 {lang === "EN"
-                  ? "Official professional certifications in Database Administration, SQL, Python, and Business Intelligence."
-                  : "Kredensial dan sertifikasi resmi di bidang Database Administration, SQL, Python, dan Business Intelligence."}
+                  ? "Official professional certifications in Database Administration, SQL, Python, Business Intelligence, and AI."
+                  : "Kredensial dan sertifikasi resmi di bidang Database Administration, SQL, Python, Business Intelligence, dan AI."}
               </p>
             </div>
           </div>
