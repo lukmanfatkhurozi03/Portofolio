@@ -81,6 +81,13 @@ const Icons = {
       <path d="M7 17 17 7" />
     </svg>
   ),
+  Download: () => (
+    <svg className="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+      <polyline points="7 10 12 15 17 10" />
+      <line x1="12" x2="12" y1="15" y2="3" />
+    </svg>
+  ),
   LinkedIn: () => (
     <svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
@@ -242,9 +249,9 @@ const DATA = {
       shape: "square",
     },
     {
-      code: "Pd",
-      name: { EN: "Pandas", ID: "Pandas" },
-      sub: { EN: "Data Cleaning", ID: "Pembersihan Data" },
+      code: "LF",
+      name: { EN: "Langflow", ID: "Langflow" },
+      sub: { EN: "AI Agent Workflow", ID: "Alur Kerja AI Agent" },
       bg: "bg-[#2e1065] border-[#c084fc]",
       text: "text-[#c084fc]",
       shape: "square",
@@ -527,6 +534,136 @@ const DATA = {
       ],
       previewType: "sql",
     },
+    {
+      id: "proyek-4-langflow-banjir-dki",
+      number: { EN: "PROJECT 4", ID: "PROYEK 4" },
+      category: {
+        EN: "AI Agent & Data Analytics • IBM SkillsBuild Capstone",
+        ID: "AI Agent & Analisis Data • Capstone IBM SkillsBuild",
+      },
+      toolBadge: "Langflow AI Agent",
+      period: { EN: "Dec 2026", ID: "Desember 2026" },
+      title: {
+        EN: "Jakarta Flood Risk & Emergency Response Prioritizer Agent",
+        ID: "Jakarta Flood Risk & Emergency Response Prioritizer Agent",
+      },
+      subtitle: {
+        EN: "Source: Satu Data Jakarta (BPBD DKI 2023) • 178 Rows × 15 Cols | Langflow 3-Stage LLM Chaining",
+        ID: "Sumber: Satu Data Jakarta (BPBD DKI 2023) • 178 Baris × 15 Kolom | Langflow 3-Tahap LLM Chaining",
+      },
+      externalLink: "/projects/langflow-banjir/Jakarta_Flood_Risk_Analyzer_Langflow.json",
+      downloadName: "Jakarta_Flood_Risk_Analyzer_Langflow.json",
+      externalLabel: {
+        EN: "Download Langflow Flow (.json)",
+        ID: "Unduh File Flow Langflow (.json)",
+      },
+      platformBadge: { EN: "Langflow + Gemini", ID: "Langflow + Gemini" },
+      tags: {
+        EN: [
+          "Langflow",
+          "3-Stage LLM Chaining",
+          "Prompt Engineering",
+          "BPBD DKI Jakarta 2023",
+          "Risk Triage P1–P3",
+        ],
+        ID: [
+          "Langflow",
+          "LLM Chaining 3-Tahap",
+          "Prompt Engineering",
+          "BPBD DKI Jakarta 2023",
+          "Klasifikasi Risiko P1–P3",
+        ],
+      },
+      highlights: {
+        EN: [
+          "Built a modular 8-component, 3-stage LLM chaining agent in Langflow (Read File → 3× Prompt Templates & Gemini LLM → Chat Output) processing 178 official BPBD DKI Jakarta 2023 flood records (15 columns) from Satu Data Jakarta.",
+          "Automated city distribution analysis (South Jakarta: 80, East Jakarta: 52, West Jakarta: 36), bimodal peak months (Feb, Nov, Mar), P1–P3 risk triage, data quality auditing (Month 8–10 voids & underreporting), Jakarta Flood Vulnerability Index (85/100), Top 5 Hotspot mapping (Cawang, Cilandak Timur, Rawa Terate, Kedaung Kaliangke), and an inter-agency Action Plan (BPBD, SDA, Dinsos, Kominfotik).",
+          "Compiled an automated executive report complete with a ready-to-publish public early warning announcement (Jakarta Siaga 112 & JAKI) and a 4-point emergency readiness checklist for P1 hotspot sub-district posts.",
+        ],
+        ID: [
+          "Merancang AI Agent modular 8 komponen dengan arsitektur 3-tahap LLM Chaining di Langflow (Read File → 3× Prompt Template & LLM Gemini → Chat Output) untuk memproses 178 data resmi kejadian banjir BPBD DKI Jakarta 2023 (15 kolom) dari Satu Data Jakarta.",
+          "Mengotomatiskan analisis distribusi wilayah (Jakarta Selatan: 80, Jakarta Timur: 52, Jakarta Barat: 36), 3 bulan puncak banjir (Feb, Nov, Mar), klasifikasi risiko P1–P3, audit kelengkapan data (data void bulan 8–10 & underreporting), Jakarta Flood Vulnerability Index (85/100), pemetaan Top 5 Kelurahan Hotspot (Cawang, Cilandak Timur, Rawa Terate, Kedaung Kaliangke), serta Matriks Action Plan lintas dinas (BPBD, SDA, Dinsos, Kominfotik).",
+          "Menghasilkan laporan eksekutif otomatis lengkap dengan draf pengumuman resmi peringatan dini warga (Jakarta Siaga 112 & JAKI) dan 4 poin checklist kesiapsiagaan posko kelurahan di wilayah prioritas P1.",
+        ],
+      },
+      metrics: [
+        {
+          label: { EN: "Vulnerability Index", ID: "Skor Kerentanan" },
+          value: "85 / 100",
+        },
+        {
+          label: { EN: "Architecture", ID: "Arsitektur" },
+          value: { EN: "8 Nodes • 3-Stage LLM", ID: "8 Komponen • 3 Tahap" },
+        },
+        {
+          label: { EN: "Dataset", ID: "Dataset" },
+          value: { EN: "178 Rows (BPBD DKI)", ID: "178 Baris (BPBD DKI)" },
+        },
+      ],
+      previewType: "langflow",
+    },
+  ],
+  langflowGallery: [
+    {
+      image: "/projects/langflow-banjir/MainFlow.jpg",
+      shortLabel: { EN: "Flow Canvas", ID: "Alur Kanvas" },
+      title: {
+        EN: "Langflow 3-Stage LLM Chaining Canvas (8 Components)",
+        ID: "Kanvas Langflow 3-Tahap LLM Chaining (8 Komponen)",
+      },
+      caption: {
+        EN: "Read File (CSV BPBD 2023) → 3× Prompt Templates & Gemini Language Models → Chat Output.",
+        ID: "Read File (CSV BPBD 2023) → 3× Prompt Template & Language Model Gemini → Chat Output.",
+      },
+    },
+    {
+      image: "/projects/langflow-banjir/Hasil1.jpg",
+      shortLabel: { EN: "Score 85/100", ID: "Skor 85/100" },
+      title: {
+        EN: "Executive Summary & Jakarta Flood Vulnerability Index (85/100)",
+        ID: "Ringkasan Eksekutif & Skor Kerentanan Banjir (85/100)",
+      },
+      caption: {
+        EN: "Top affected municipalities (South, East, West Jakarta) and bimodal peak months (Feb, Nov, Mar).",
+        ID: "Wilayah administrasi paling terdampak (Jaksel, Jaktim, Jakbar) serta 3 bulan puncak banjir.",
+      },
+    },
+    {
+      image: "/projects/langflow-banjir/Hasil2.jpg",
+      shortLabel: { EN: "Top 5 Hotspots", ID: "Top 5 Hotspot" },
+      title: {
+        EN: "Data Completeness Audit & Top 5 Priority Hotspots",
+        ID: "Audit Kualitas Data & Top 5 Kelurahan Hotspot Prioritas",
+      },
+      caption: {
+        EN: "Identifies Month 8–10 data void, social impact underreporting, and critical P1 areas (Cawang, Cilandak Timur, Rawa Terate, Kedaung Kaliangke).",
+        ID: "Mendeteksi data void bulan 8–10, indikasi underreporting, dan kelurahan kritis P1 (Cawang, Cilandak Timur, Rawa Terate, Kedaung Kaliangke).",
+      },
+    },
+    {
+      image: "/projects/langflow-banjir/Hasil5.jpg",
+      shortLabel: { EN: "Early Warning", ID: "Peringatan Dini" },
+      title: {
+        EN: "Public Early Warning Announcement Draft (BPBD DKI)",
+        ID: "Draf Pengumuman Resmi Peringatan Dini Warga (BPBD DKI)",
+      },
+      caption: {
+        EN: "Ready-to-post public warning highlighting hotspot sub-districts and practical preparedness steps.",
+        ID: "Pengumuman resmi siap unggah yang menyorot kelurahan hotspot dan langkah kesiapsiagaan warga.",
+      },
+    },
+    {
+      image: "/projects/langflow-banjir/Hasil7.jpg",
+      shortLabel: { EN: "Posko Checklist", ID: "Checklist Posko" },
+      title: {
+        EN: "Rapid Readiness Checklist for P1 Hotspot Sub-District Posts",
+        ID: "Checklist Cepat Kesiapsiagaan Posko Kelurahan Hotspot P1",
+      },
+      caption: {
+        EN: "4 operational checklist actions for local leaders covering warning sirens, evacuation shelters, vulnerable groups, and real-time reporting.",
+        ID: "4 poin checklist operasional untuk Lurah & Ketua RW mencakup aktivasi peringatan, posko, evakuasi rentan, dan validasi data real-time.",
+      },
+    },
   ],
   experiences: [
     {
@@ -692,6 +829,8 @@ export default function PortfolioPage() {
   const [theme, setTheme] = useState<Theme>("dark");
   const [activeFilter, setActiveFilter] = useState<string>("ALL");
   const [selectedCert, setSelectedCert] = useState<Certification | null>(null);
+  const [activeLangflowSlide, setActiveLangflowSlide] = useState<number>(0);
+  const [selectedLangflowIndex, setSelectedLangflowIndex] = useState<number | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState<boolean>(false);
   const [activeSection, setActiveSection] = useState<string>("#top");
   const [scrollProgress, setScrollProgress] = useState<number>(0);
@@ -736,6 +875,7 @@ export default function PortfolioPage() {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         setSelectedCert(null);
+        setSelectedLangflowIndex(null);
         setMobileMenuOpen(false);
       }
     };
@@ -1222,8 +1362,8 @@ export default function PortfolioPage() {
               <div className="mx-auto mt-2.5 h-1 w-16 rounded-full bg-amber-500" />
               <p className="mt-3 text-sm text-slate-600 dark:text-slate-300">
                 {lang === "EN"
-                  ? "Case studies in Data Analysis, Business Intelligence Dashboards, and Cloud SQL."
-                  : "Studi kasus analisis data, dashboard interaktif Power BI & Excel, serta Google BigQuery SQL."}
+                  ? "Case studies in Data Analysis, Business Intelligence Dashboards, Cloud SQL, and Langflow AI Agents."
+                  : "Studi kasus analisis data, dashboard interaktif Power BI & Excel, Google BigQuery SQL, serta AI Agent Langflow."}
               </p>
             </div>
 
@@ -1233,7 +1373,7 @@ export default function PortfolioPage() {
               role="group"
               aria-label="Filter projects by tool"
             >
-              {["ALL", "Microsoft Excel", "Power BI", "Google BigQuery SQL"].map((filter) => (
+              {["ALL", "Microsoft Excel", "Power BI", "Google BigQuery SQL", "Langflow AI Agent"].map((filter) => (
                 <button
                   key={filter}
                   type="button"
@@ -1247,8 +1387,8 @@ export default function PortfolioPage() {
                 >
                   {filter === "ALL"
                     ? lang === "EN"
-                      ? "All Projects (3)"
-                      : "Semua Proyek (3)"
+                      ? `All Projects (${DATA.projects.length})`
+                      : `Semua Proyek (${DATA.projects.length})`
                     : filter}
                 </button>
               ))}
@@ -1297,27 +1437,39 @@ export default function PortfolioPage() {
                         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-xl border border-amber-500/30 bg-amber-500/10 p-3.5 min-w-0">
                           <div className="min-w-0 w-full">
                             <div className="text-[11px] font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400">
-                              {lang === "EN"
+                              {"downloadName" in project && project.downloadName
+                                ? lang === "EN"
+                                  ? "Langflow Export File"
+                                  : "File Export Alur Langflow"
+                                : lang === "EN"
                                 ? "Full Documentation Link"
                                 : "Tautan Lengkap Pengerjaan"}
                             </div>
                             <a
                               href={project.externalLink}
-                              target="_blank"
-                              rel="noopener noreferrer"
+                              download={"downloadName" in project ? project.downloadName : undefined}
+                              target={"downloadName" in project && project.downloadName ? undefined : "_blank"}
+                              rel={"downloadName" in project && project.downloadName ? undefined : "noopener noreferrer"}
                               className="mt-0.5 block truncate font-mono text-xs text-slate-700 dark:text-slate-200 underline underline-offset-2 hover:text-amber-500"
                             >
-                              {project.externalLink}
+                              {"downloadName" in project && project.downloadName
+                                ? project.downloadName
+                                : project.externalLink}
                             </a>
                           </div>
                           <a
                             href={project.externalLink}
-                            target="_blank"
-                            rel="noopener noreferrer"
+                            download={"downloadName" in project ? project.downloadName : undefined}
+                            target={"downloadName" in project && project.downloadName ? undefined : "_blank"}
+                            rel={"downloadName" in project && project.downloadName ? undefined : "noopener noreferrer"}
                             className="inline-flex w-full sm:w-auto justify-center shrink-0 items-center gap-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 px-3.5 py-2.5 sm:py-2 text-xs font-bold text-zinc-950 transition-colors"
                           >
                             <span>{project.externalLabel[lang]}</span>
-                            <Icons.ExternalLink />
+                            {"downloadName" in project && project.downloadName ? (
+                              <Icons.Download />
+                            ) : (
+                              <Icons.ExternalLink />
+                            )}
                           </a>
                         </div>
 
@@ -1548,6 +1700,86 @@ export default function PortfolioPage() {
                             </div>
                             <div>
                               <span className="text-amber-400">LIMIT</span> 10;
+                            </div>
+                          </div>
+                        </div>
+                      )}
+
+                      {/* PROYEK 4 PREVIEW (LANGFLOW INTERACTIVE GALLERY) */}
+                      {project.previewType === "langflow" && (
+                        <div className="my-4 space-y-3 min-w-0">
+                          {/* Interactive Screenshot Viewer */}
+                          <button
+                            type="button"
+                            onClick={() => setSelectedLangflowIndex(activeLangflowSlide)}
+                            className="group/preview relative block w-full cursor-pointer overflow-hidden rounded-lg border border-slate-200 dark:border-[#3d4254] bg-[#14161f] text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500"
+                          >
+                            <div className="relative aspect-[16/9] w-full overflow-hidden">
+                              <img
+                                src={DATA.langflowGallery[activeLangflowSlide].image}
+                                alt={DATA.langflowGallery[activeLangflowSlide].title[lang]}
+                                className="h-full w-full object-cover object-top transition-transform duration-300 group-hover/preview:scale-105"
+                                loading="lazy"
+                              />
+                              <div className="absolute inset-0 flex items-center justify-center bg-black/0 opacity-0 transition-all group-hover/preview:bg-black/50 group-hover/preview:opacity-100">
+                                <span className="inline-flex items-center gap-1.5 rounded-lg bg-amber-500 px-3 py-1.5 text-xs font-bold text-zinc-950 shadow-sm">
+                                  <Icons.ZoomIn />
+                                  <span>
+                                    {lang === "EN" ? "Zoom Preview" : "Perbesar Pratinjau"}
+                                  </span>
+                                </span>
+                              </div>
+                            </div>
+                            <div className="border-t border-[#2d3242] bg-[#191b24] px-3 py-2">
+                              <div className="flex items-center justify-between gap-2 text-[11px] font-bold text-amber-400">
+                                <span className="truncate">
+                                  {DATA.langflowGallery[activeLangflowSlide].title[lang]}
+                                </span>
+                                <span className="shrink-0 font-mono text-[10px] text-slate-400">
+                                  {activeLangflowSlide + 1} / {DATA.langflowGallery.length}
+                                </span>
+                              </div>
+                              <p className="mt-0.5 line-clamp-2 text-[10.5px] leading-snug text-slate-300">
+                                {DATA.langflowGallery[activeLangflowSlide].caption[lang]}
+                              </p>
+                            </div>
+                          </button>
+
+                          {/* Slide Switcher Tabs */}
+                          <div className="flex flex-wrap gap-1.5">
+                            {DATA.langflowGallery.map((slide, sIdx) => (
+                              <button
+                                key={slide.image}
+                                type="button"
+                                onClick={() => setActiveLangflowSlide(sIdx)}
+                                className={`cursor-pointer rounded-md px-2.5 py-1 text-[10.5px] font-bold transition-colors ${
+                                  activeLangflowSlide === sIdx
+                                    ? "bg-amber-500 text-zinc-950 shadow-xs"
+                                    : "border border-slate-200 dark:border-[#3d4254] bg-white dark:bg-[#232631] text-slate-600 dark:text-slate-300 hover:border-amber-500 hover:text-amber-500"
+                                }`}
+                              >
+                                {slide.shortLabel[lang]}
+                              </button>
+                            ))}
+                          </div>
+
+                          {/* 3-Stage LLM Pipeline & Key Finding Mini Cards */}
+                          <div className="grid grid-cols-2 gap-2">
+                            <div className="rounded-lg border border-slate-200 dark:border-[#3d4254] bg-white dark:bg-[#232631] p-2.5">
+                              <div className="text-[10px] font-medium text-slate-500 dark:text-slate-400">
+                                {lang === "EN" ? "Vulnerability Index" : "Indeks Kerentanan"}
+                              </div>
+                              <div className="mt-0.5 font-mono text-sm font-bold text-amber-600 dark:text-amber-400">
+                                85 / 100
+                              </div>
+                            </div>
+                            <div className="rounded-lg border border-slate-200 dark:border-[#3d4254] bg-white dark:bg-[#232631] p-2.5">
+                              <div className="text-[10px] font-medium text-slate-500 dark:text-slate-400">
+                                {lang === "EN" ? "Peak Month (2023)" : "Puncak Banjir (2023)"}
+                              </div>
+                              <div className="mt-0.5 font-mono text-sm font-bold text-slate-900 dark:text-white">
+                                {lang === "EN" ? "Feb (50 cases)" : "Feb (50 kasus)"}
+                              </div>
                             </div>
                           </div>
                         </div>
@@ -1909,6 +2141,87 @@ export default function PortfolioPage() {
                 src={selectedCert.image}
                 alt={selectedCert.title}
                 className="max-h-[70vh] w-auto rounded-lg object-contain shadow-sm"
+              />
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Lightbox Modal for Viewing Full-Resolution Langflow Project Screenshots */}
+      {selectedLangflowIndex !== null && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="langflow-modal-title"
+          onClick={() => setSelectedLangflowIndex(null)}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-xs"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="animate-modal-in relative max-h-[92vh] w-full max-w-5xl overflow-hidden rounded-2xl border border-slate-200 dark:border-[#3d4254] bg-white dark:bg-[#232631] shadow-2xl flex flex-col"
+          >
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 dark:border-[#343847] px-5 py-3.5">
+              <div className="min-w-0">
+                <div className="flex items-center gap-2">
+                  <span className="rounded bg-amber-500 px-2 py-0.5 font-mono text-[10px] font-extrabold text-zinc-950">
+                    {selectedLangflowIndex + 1} / {DATA.langflowGallery.length}
+                  </span>
+                  <span className="rounded bg-amber-500/20 px-2 py-0.5 font-mono text-[10px] font-bold text-amber-500">
+                    Langflow AI Agent
+                  </span>
+                </div>
+                <h3
+                  id="langflow-modal-title"
+                  className="mt-1 text-sm sm:text-base font-bold text-slate-900 dark:text-white"
+                >
+                  {DATA.langflowGallery[selectedLangflowIndex].title[lang]}
+                </h3>
+                <p className="text-xs text-slate-500 dark:text-slate-400">
+                  {DATA.langflowGallery[selectedLangflowIndex].caption[lang]}
+                </p>
+              </div>
+
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => {
+                    const prev =
+                      (selectedLangflowIndex - 1 + DATA.langflowGallery.length) %
+                      DATA.langflowGallery.length;
+                    setSelectedLangflowIndex(prev);
+                    setActiveLangflowSlide(prev);
+                  }}
+                  className="cursor-pointer rounded-lg border border-slate-200 dark:border-[#3d4254] bg-slate-100 dark:bg-[#2c303d] px-3 py-1.5 text-xs font-bold text-slate-700 dark:text-slate-200 hover:border-amber-500 hover:text-amber-500"
+                >
+                  ← {lang === "EN" ? "Prev" : "Sebelumnya"}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const next = (selectedLangflowIndex + 1) % DATA.langflowGallery.length;
+                    setSelectedLangflowIndex(next);
+                    setActiveLangflowSlide(next);
+                  }}
+                  className="cursor-pointer rounded-lg border border-slate-200 dark:border-[#3d4254] bg-slate-100 dark:bg-[#2c303d] px-3 py-1.5 text-xs font-bold text-slate-700 dark:text-slate-200 hover:border-amber-500 hover:text-amber-500"
+                >
+                  {lang === "EN" ? "Next" : "Selanjutnya"} →
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setSelectedLangflowIndex(null)}
+                  className="cursor-pointer inline-flex items-center gap-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 px-3 py-1.5 text-xs font-bold text-zinc-950"
+                >
+                  <Icons.Close />
+                  <span>{lang === "EN" ? "Close" : "Tutup"}</span>
+                </button>
+              </div>
+            </div>
+
+            <div className="flex-1 overflow-auto bg-slate-100 dark:bg-[#191b24] p-4 flex items-center justify-center">
+              <img
+                src={DATA.langflowGallery[selectedLangflowIndex].image}
+                alt={DATA.langflowGallery[selectedLangflowIndex].title[lang]}
+                className="max-h-[72vh] w-auto rounded-lg object-contain shadow-sm"
               />
             </div>
           </div>
