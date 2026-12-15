@@ -728,12 +728,12 @@ const DATA = {
     gpa: "3.95 / 4.00",
     highlights: {
       EN: [
-        "Cumulative GPA: 3.95 / 4.00 (Portfolio Deck: 3.94)",
+        "Cumulative GPA: 3.95 / 4.00",
         "BNSP Certified — Database Administrator (No. Reg. DMS.1241.00955 2026)",
         "Focus on Information Systems, Database Management, and Business Intelligence",
       ],
       ID: [
-        "IPK Kumulatif: 3.95 / 4.00 (Slide Portofolio: 3.94)",
+        "IPK Kumulatif: 3.95 / 4.00",
         "Tersertifikasi BNSP — Database Administrator (No. Reg. DMS.1241.00955 2026)",
         "Fokus pada Sistem Informasi, Manajemen Basis Data, dan Business Intelligence",
       ],
