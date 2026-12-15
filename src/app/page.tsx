@@ -203,7 +203,14 @@ const DATA = {
     github: "https://github.com/lukmanfatkhurozi03",
     instagram: "https://instagram.com/lukman.ftr",
     instagramHandle: "@lukman.ftr",
-    cvUrl: "/CV_Lukman_Fatkhurozi.pdf",
+    cvUrl: {
+      EN: "/CV_Lukman_Fatkhurozi_EN.pdf",
+      ID: "/CV_Lukman_Fatkhurozi_ID.pdf",
+    },
+    cvFilename: {
+      EN: "CV_Lukman_Fatkhurozi_Data_Analyst_ENG.pdf",
+      ID: "CV_Lukman_Fatkhurozi_Data_Analyst_IND.pdf",
+    },
     portfolioPdfUrl: "/Portofolio_Lukman_Fatkhurozi.pdf",
   },
   skillBadges: [
@@ -1151,19 +1158,47 @@ export default function PortfolioPage() {
                     </a>
                   </div>
 
-                  <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center md:justify-start gap-x-4 gap-y-1.5 text-sm">
-                    <a
-                      href={DATA.profile.cvUrl}
-                      download="CV_Lukman_Fatkhurozi.pdf"
-                      className="inline-flex items-center gap-1.5 font-bold group"
-                    >
-                      <span className="text-amber-500 group-hover:underline">
-                        {lang === "EN" ? "Download" : "Unduh"}
-                      </span>
-                      <span className="text-slate-800 dark:text-white group-hover:underline">
-                        Curriculum Vitae (CV)
-                      </span>
-                    </a>
+                  <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center md:justify-start gap-x-4 gap-y-2 text-sm">
+                    <div className="inline-flex flex-wrap items-center justify-center gap-2">
+                      <a
+                        href={DATA.profile.cvUrl[lang]}
+                        download={DATA.profile.cvFilename[lang]}
+                        className="inline-flex items-center gap-1.5 font-bold group"
+                      >
+                        <span className="text-amber-500 group-hover:underline">
+                          {lang === "EN" ? "Download" : "Unduh"}
+                        </span>
+                        <span className="text-slate-800 dark:text-white group-hover:underline">
+                          Curriculum Vitae
+                        </span>
+                      </a>
+                      <div className="inline-flex items-center gap-1">
+                        <a
+                          href={DATA.profile.cvUrl.ID}
+                          download={DATA.profile.cvFilename.ID}
+                          className={`rounded px-1.5 py-0.5 font-mono text-[11px] font-bold transition-colors ${
+                            lang === "ID"
+                              ? "bg-amber-500 text-zinc-950 hover:bg-amber-400"
+                              : "border border-slate-300 dark:border-slate-600 text-slate-600 dark:text-slate-300 hover:border-amber-500 hover:text-amber-500"
+                          }`}
+                          title="Unduh CV Bahasa Indonesia (PDF)"
+                        >
+                          ID
+                        </a>
+                        <a
+                          href={DATA.profile.cvUrl.EN}
+                          download={DATA.profile.cvFilename.EN}
+                          className={`rounded px-1.5 py-0.5 font-mono text-[11px] font-bold transition-colors ${
+                            lang === "EN"
+                              ? "bg-amber-500 text-zinc-950 hover:bg-amber-400"
+                              : "border border-slate-300 dark:border-slate-600 text-slate-600 dark:text-slate-300 hover:border-amber-500 hover:text-amber-500"
+                          }`}
+                          title="Download CV English Version (PDF)"
+                        >
+                          EN
+                        </a>
+                      </div>
+                    </div>
                     <span className="hidden sm:inline text-slate-300 dark:text-slate-600">|</span>
                     <a
                       href={DATA.profile.portfolioPdfUrl}
@@ -2261,11 +2296,11 @@ export default function PortfolioPage() {
             </a>
             <span>•</span>
             <a
-              href={DATA.profile.cvUrl}
-              download="CV_Lukman_Fatkhurozi.pdf"
+              href={DATA.profile.cvUrl[lang]}
+              download={DATA.profile.cvFilename[lang]}
               className="font-bold text-amber-500 hover:underline"
             >
-              {lang === "EN" ? "Download CV" : "Unduh CV"}
+              {lang === "EN" ? "Download CV (EN)" : "Unduh CV (ID)"}
             </a>
           </div>
         </div>
